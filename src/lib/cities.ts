@@ -10,8 +10,11 @@ export const FOCUSED_CITIES = [
      "Jilin China",
   "Shenyang China",
   "Changchun China",
-
-
+  "New York NY",
+"Sydney Australia",
+  "London UK",
+  "Tokyo Japan",
+  "Paris France",
   "San Jose CA",
   "Davis CA",
   "Miami FL",
@@ -21,12 +24,9 @@ export const FOCUSED_CITIES = [
 ];
 
 export const OTHER_CITIES = [
-  "New York NY",
   
-  "London UK",
-  "Tokyo Japan",
-  "Paris France",
-  "Sydney Australia",
+
+  
     "São Paulo Brazil",
   "Hamilton Bermuda",
   "Brasilia Brazil",
@@ -59,6 +59,7 @@ export const OTHER_CITIES = [
 
   // International
   "Vancouver Canada",
+  "Sydney Australia",
   "San Jose Costa Rica",
   "Wellington New Zealand",
   "Bahamas",
